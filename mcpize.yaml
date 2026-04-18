@@ -1,0 +1,6 @@
+name: openapi-mcp-bridge-api
+description: "기존 REST API의 OpenAPI 스펙을 자동으로 MCP 도구 정의로 변환하여 AI Agent 연동"
+version: 1
+runtime: typescript
+entry: src/index.js
+mcpPath: /mcp
